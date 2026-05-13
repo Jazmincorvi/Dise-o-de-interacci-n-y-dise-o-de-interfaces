@@ -1,2 +1,2 @@
-# Dise-o-de-interacci-n-y-dise-o-de-interfaces
+# Diseno-de-interaccion-y-diseno-de-interfaces
 generación prototipado en python
